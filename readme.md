@@ -30,13 +30,14 @@ user guide inclued in the software (click on "?" in top bar)
 
 **RadioSkyMap** is an desktop application designed for radio astronomy enthusiasts and amateur astronomers. It provides a **real-time sky map **with (azimuth/elevation) overlaid with **Neutral Hydrogen (HI) emission data (Leiden/Argentine/Bonn (LAB) survey), 408 MHz synchrotron continuum maps (haslam Remazeilles 2014)**, and major celestial radio source catalogs (such as **3CR,Third Cambridge Catalogue of Radio Sources (3C Revised), Parkes PKSCAT90 - The Southern RadioSource Database**, **GLEAM 4-Jy (G4Jy) catalog**, **Messier, NGC,IC catalog** ).  Alongside spectral profile data acquisition from the **Leiden/Argentine/Bonn (LAB) survey**  off line local databases , and **55 HI Galaxy spectra from professional observatory**. It also integrates seamlessly with **ASCOM-compliant telescope** mounts for automated tracking and pointing ("**GOTO**"), and meridian driving antenna task scheduler.
 
+Please read the user guide (in this ghithub) to use the software  
+
 
 
 ![HI line observation vs HI line form Lab Survey](https://github.com/Radio-Source/RadioSkyMap/blob/main/img/hi_line_p_terrier.png)
 
 ![M33 Galaxy spectra from Arecibo vs Jason Burnfield 2.4m antenna](https://github.com/Radio-Source/RadioSkyMap/blob/main/img/M33_j_burnfield_2-4m.png)
 
-Please read the user guide (in this ghithub) to use the software  
 
 Pierre Terrier   2026    RadioSkyMap v 1.0
 
