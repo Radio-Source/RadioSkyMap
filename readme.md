@@ -32,7 +32,7 @@ user guide inclued in the software (click on "?" in top bar)
 
 Please read the user guide (in this ghithub) to use the software  
 
-
+![RadioSkyMap auto-meridian-transit](https://github.com/Radio-Source/RadioSkyMap/blob/main/img/auto-meridian-transit.png)
 
 ![HI line observation vs HI line form Lab Survey](https://github.com/Radio-Source/RadioSkyMap/blob/main/img/hi_line_p_terrier.png)
 
