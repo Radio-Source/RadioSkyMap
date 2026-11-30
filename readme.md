@@ -38,6 +38,7 @@ Please read the user guide (in this ghithub) to use the software
 
 ![M33 Galaxy spectra from Arecibo vs Jason Burnfield 2.4m antenna](https://github.com/Radio-Source/RadioSkyMap/blob/main/img/M33_j_burnfield_2-4m.png)
 
+![Jupiter Transit and Radio Jove burst prevision](https://github.com/Radio-Source/RadioSkyMap/blob/main/img/jupiter_transit.png)
 
-Pierre Terrier   2026    RadioSkyMap v 1.0
+Pierre Terrier   2026    RadioSkyMap v 1.1
 
