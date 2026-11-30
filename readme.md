@@ -41,4 +41,4 @@ Please read the user guide (in this ghithub) to use the software
 ![Jupiter Transit and Radio Jove burst prevision](https://github.com/Radio-Source/RadioSkyMap/blob/main/img/jupiter_transit.png)
 
 Pierre Terrier   2026    RadioSkyMap v 1.1
-
+Question or contact smallradiotelescope at proton.me
