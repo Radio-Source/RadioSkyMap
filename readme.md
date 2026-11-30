@@ -1,6 +1,6 @@
 
 
-# RadioSkyMap v 1.0  
+# RadioSkyMap v 1.1  
 HI & 408 MHz Synchrotron Visualizer desktop software for Windows 10-11 and Linux ubuntu 26.04
 
 ![RadioSkyMap Gui on Cas A and ASCOM Hub](https://github.com/Radio-Source/RadioSkyMap/blob/main/img/RadioSkyMap.png)
@@ -9,7 +9,7 @@ HI & 408 MHz Synchrotron Visualizer desktop software for Windows 10-11 and Linux
 
 ## Releases:
 ## Windows 7-10-11
-To download [RadioSkyMap\_Setup\_v1.0.zip - 2026-11-26](https://www.rmob.org/file/RadioSkyMap_Setup_v1.0.zip)
+To download [RadioSkyMap\_Setup\_v1.1.zip - 2026-11-30](https://www.rmob.org/file/RadioSkyMap_Setup_v1.1.zip)
 
 To install unzip and run setup
 
